@@ -1,0 +1,15 @@
+*{
+    margin:0;
+    padding:0
+}
+
+
+
+.font-open-sans{
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+}
+
+header{
+    background-color:#FFb885;
+}

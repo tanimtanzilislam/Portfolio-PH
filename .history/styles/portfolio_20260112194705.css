@@ -1,0 +1,25 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+
+
+.font-open-sans{
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+}
+
+header{
+    background-color:#FFb885;
+    padding-top:50px;
+
+}
+
+nav{
+    width:1140px;
+    max-width: 1140px;
+    border:1px solid red;
+
+}
