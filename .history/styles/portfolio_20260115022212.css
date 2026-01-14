@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Outfit", sans-serif;
+}
+
+.color-orange{
+    color:#FD6E0A;
+}
+
+.btn{
+    background:#FD6E0A;
+    border:none;
+    padding:15px 30px;
+    color:#fff;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+header{
+    background:#FFF8F3;
+    padding-top:50px;
+}
+
+nav{
+    max-width:1140px;
+    margin:0 auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.menu{
+    display:flex;
+    gap:40px;
+    list-style:none;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#474747;
+}
+
+#banner{
+    max-width:1140px;
+    margin:60px auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.banner-image img{
+    max-width:400px;
+}
+
+.section-heading{
+    text-align:center;
+    max-width:800px;
+    margin:0 auto 50px;
+}
+
+#about, #skills, #resume{
+    padding:100px 0;
+}
+
+.about-container{
+    background:#FFF8F3;
+    padding:80px;
+    max-width:1140px;
+    margin:0 auto;
+}
+
+.about-info{
+    display:flex;
+    justify-content:space-between;
+}
+
+.skills-container{
+    max-width:1140px;
+    margin:0 auto;
+}
+
+.skill-box{
+    display:flex;
+    gap:20px;
+}
+
+.skill-card{
+    box-shadow:0 6px 30px rgba(0,0,0,0.1);
+    padding:30px;
+    width:25%;
+}
+
+.resume-container{
+    max-width:1140px;
+    margin:0 auto;
+    display:flex;
+    gap:40px;
+}
+
+.resume-card{
+    margin-bottom:20px;
+}
+
+footer{
+    background:#FFF8F3;
+    padding:100px 0;
+}
+
+.footer-container{
+    max-width:1140px;
+    margin:0 auto;
+    display:flex;
+    gap:60px;
+}
+
+.form input,
+.form textarea{
+    width:100%;
+    margin-bottom:15px;
+    padding:15px;
+    border:none;
+    border-radius:5px;
+}

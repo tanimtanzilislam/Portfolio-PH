@@ -7,20 +7,17 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="styles/portfolio.css">
 </head>
 
 <body class="font-open-sans">
-
 <header>
     <nav>
         <div class="logo">
-            <h2>Ma<span class="color-orange">r</span>y</h2>
+            <h2>Ta<span class="color-orange">n</span>zil</h2>
         </div>
-
         <ul class="menu">
             <li><a href="#">Portfolio</a></li>
             <li><a href="#">Blog</a></li>
@@ -30,17 +27,14 @@
 
     <section id="banner">
         <div class="banner-content">
-            <h2>Hi, I am</h2>
+            <h3>Hi, I am</h3>
             <h1>Md. Tanzil Islam</h1>
-
             <p>I am a Software Engineer.</p>
-
-            <div>
-                <button class="btn">Download CV</button>
-                <button class="btn">Contact</button>
+            <div class="banner-buttons">
+                <button class="btn"><i class="fa-solid fa-download"></i> Download CV</button>
+                <button class="btn contact-btn"><i class="fa-solid fa-phone"></i> Contact</button>
             </div>
         </div>
-
         <div class="banner-image">
             <img src="images/my_portfolio.jpeg" alt="Tanzil Islam Portfolio Image">
         </div>
@@ -49,7 +43,6 @@
 
 <section id="about">
     <div class="about-container">
-
         <div class="section-heading">
             <h2>About Me</h2>
             <p>
@@ -59,31 +52,139 @@
                 while meeting client requirements.
             </p>
         </div>
-
         <div class="about-info">
             <div class="info-card">
                 <p>Name</p>
                 <h4>Md. Tanzil Islam</h4>
             </div>
-
             <div class="info-card">
                 <p>Email</p>
                 <h4>tanzil@example.com</h4>
             </div>
-
             <div class="info-card">
                 <p>Specialty</p>
                 <h4>Web Development</h4>
             </div>
-
             <div class="info-card">
                 <p>Location</p>
                 <h4>Bangladesh</h4>
             </div>
         </div>
-
     </div>
 </section>
+
+<section id="skills">
+    <div class="skills-container">
+        <div class="section-heading">
+            <h2>What I Do</h2>
+            <p>
+                I have a strong foundation in web development, with expertise in HTML, CSS, and JavaScript.
+                I am also proficient in modern frameworks and libraries such as React and Node.js.
+            </p>
+        </div>
+        <div class="skill-box">
+            <div class="skill-card">
+                <img src="images/icons/js.png" alt="JavaScript">
+                <h3>JavaScript</h3>
+                <p>ES6+, DOM manipulation, Async programming, API integration, Modern frameworks.</p>
+            </div>
+            <div class="skill-card">
+                <img src="images/icons/mongo.png" alt="MongoDB">
+                <h3>MongoDB</h3>
+                <p>Database design, CRUD operations, Aggregation, Indexing, Data modeling.</p>
+            </div>
+            <div class="skill-card">
+                <img src="images/icons/nodejs.png" alt="Node.js">
+                <h3>Node.js</h3>
+                <p>Server-side development, REST APIs, Express.js, Authentication, File handling.</p>
+            </div>
+            <div class="skill-card">
+                <img src="images/icons/react.png" alt="React">
+                <h3>React</h3>
+                <p>Component-based architecture, Hooks, State management, React Router, JSX.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="resume">
+    <div class="section-heading">
+        <h2>A Summary of My Resume</h2>
+    </div>
+    <div class="resume-container">
+        <div class="education">
+            <h2 class="section-title">My Education</h2>
+            <div class="resume-card">
+                <h3 class="card-title">BSc in Computer Engineering</h3>
+                <p class="card-info">Harvard University / 2015-2017</p>
+                <p class="card-text">Specialized in software engineering and web technologies. Graduated with honors.</p>
+            </div>
+            <hr>
+            <div class="resume-card">
+                <h3 class="card-title">Diploma in Web Development</h3>
+                <p class="card-info">MIT Online / 2014-2015</p>
+                <p class="card-text">Completed advanced web development courses focusing on modern frameworks.</p>
+            </div>
+            <hr>
+            <div class="resume-card">
+                <h3 class="card-title">High School Diploma</h3>
+                <p class="card-info">Science Background / 2012-2014</p>
+                <p class="card-text">Focused on mathematics and computer science fundamentals.</p>
+            </div>
+        </div>
+        
+        <div class="experience">
+            <h2 class="section-title">My Experience</h2>
+            <div class="resume-card">
+                <h3 class="card-title">Senior Web Developer</h3>
+                <p class="card-info">Tech Solutions Inc. / 2020-Present</p>
+                <p class="card-text">Lead developer for multiple web applications using React and Node.js.</p>
+            </div>
+            <hr>
+            <div class="resume-card">
+                <h3 class="card-title">Frontend Developer</h3>
+                <p class="card-info">Digital Agency Ltd. / 2018-2020</p>
+                <p class="card-text">Developed responsive websites and web applications for various clients.</p>
+            </div>
+            <hr>
+            <div class="resume-card">
+                <h3 class="card-title">Junior Web Developer</h3>
+                <p class="card-info">StartUp Co. / 2017-2018</p>
+                <p class="card-text">Assisted in developing and maintaining company websites and applications.</p>
+            </div>
+        </div>
+    </div>
+    <div class="resume-button text-center">
+        <button class="btn"><i class="fa-solid fa-download"></i> Download CV</button>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <div class="social">
+            <h2>Let's Connect</h2>
+            <p>Please fill out the form on this section to contact with me or call between 9:00 A.M and 8.00 PM ET, Monday through Friday.</p>
+            <div class="icons">
+                <a href="#"><img src="images/icons/facebook.png" alt="Facebook"></a>
+                <a href="#"><img src="images/icons/twitter.png" alt="Twitter"></a>
+                <a href="#"><img src="images/icons/insta.png" alt="Instagram"></a>
+            </div>
+        </div>
+        <form action="#" class="contact-form">
+            <h2>Let's Message Me</h2>
+            <div class="form-group">
+                <input type="text" placeholder="Your Name">
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Your Email">
+            </div>
+            <div class="form-group">
+                <textarea rows="10" placeholder="Message"></textarea>
+            </div>
+            <input class="btn" type="submit" value="Submit">
+        </form>
+    </div>
+</footer>
 
 </body>
 </html>

@@ -1,0 +1,229 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* shared styles */
+.font-open-sans{
+    font-family:"Outfit", sans-serif;
+}
+
+.logo h2{
+    font-size:45px;
+    font-weight:900;
+}
+
+.color-orange{
+    color:#FD6E0A;
+}
+
+.btn{
+    background-color:#FD6E0A;
+    border:none;
+    padding:18px 35px;
+    border-radius:5px;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    color:#fff;
+}
+
+/* section heading */
+.section-heading{
+    max-width:827px;
+    margin:0 auto;
+    text-align:center;
+}
+
+.section-heading h2{
+    font-size:35px;
+    margin-bottom:30px;
+}
+
+.section-heading p{
+    font-size:18px;
+    margin-bottom:30px;
+    line-height:30px;
+    color:#757575;
+}
+
+.text-center{
+    text-align:center;
+}
+
+/* header style */
+header{
+    background:
+        url("../images/developer.png") top left no-repeat,
+        url("../images/header_bg.png") bottom right no-repeat,
+        #FFF8F3;
+    padding-top:50px;
+    background-position:23px 38px ,bottom right;
+}
+
+/* navbar */
+nav{
+    max-width:1140px;
+    margin:0 auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav .menu{
+    display:flex;
+    list-style:none;
+    gap:51px;
+    align-items:center;
+}
+
+nav .menu a{
+    font-size:20px;
+    color:#474747;
+    text-decoration:none;
+}
+
+/* banner section */
+#banner{
+    max-width:1140px;
+    margin:47px auto 0;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+#banner .banner-content{
+    max-width:585px;
+}
+
+#banner .banner-content h3{
+    font-size:45px;
+    font-weight:600;
+    color:#474747;
+}
+
+#banner .banner-content h1{
+    font-size:85px;
+    font-weight:bold;
+    color:#181818;
+    margin-bottom:20px;
+}
+
+#banner .banner-content p{
+    font-size:18px;
+    color:#757575;
+    line-height:30px;
+    margin-bottom:30px;
+}
+
+/* banner image */
+#banner .banner-image img{
+    max-width:585px;
+    display:block;
+}
+
+/* about / skills / resume */
+#about, #skills, #resume{
+    padding-top:130px;
+}
+
+#about .about-container{
+    max-width:1140px;
+    width:71%;
+    margin:0 auto;
+    text-align:center;
+    background-color:#FFF8F3;
+    padding:131px 156px;
+}
+
+#about .about-info{
+    display:flex;
+    justify-content:space-around;
+}
+
+/* skills */
+#skills .skills-container{
+    width:71%;
+    max-width:1140px;
+    margin:0 auto;
+}
+
+.skill-box{
+    display:flex;
+    gap:24px;
+}
+
+.skill-card{
+    padding:30px;
+    box-shadow:0 6px 50px rgba(0,0,0,0.15);
+    max-width:267px;
+}
+
+/* resume */
+#resume .resume-container{
+    width:71%;
+    max-width:1140px;
+    margin:113px auto 0;
+    display:flex;
+    gap:24px;
+}
+
+.resume-container hr{
+    margin:30px 0;
+}
+
+.section-title{
+    font-size:30px;
+    margin-bottom:30px;
+    color:#474747;
+}
+
+.resume-card .card-title{
+    font-size:25px;
+    font-weight:bold;
+    margin-bottom:10px;
+    color:#474747;
+}
+
+.resume-card .card-info{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:20px;
+    color:#757575;
+}
+
+.resume-card .card-text{
+    font-size:16px;
+    line-height:28px;
+    color:#757575;
+}
+
+/* footer */
+footer{
+    margin-top:130px;
+    background-color:#FFF8F3;
+    padding:130px 0;
+}
+
+.footer-container{
+    width:71%;
+    max-width:1140px;
+    margin:0 auto;
+    display:flex;
+    gap:116px;
+}
+
+.footer-container .icons a{
+    margin-right:24px;
+}
+
+.footer-container form input,
+.footer-container form textarea{
+    width:461px;
+    padding:18px 31px;
+    margin:24px 0;
+    border:none;
+    border-radius:5px;
+    color:#757575;
+}
